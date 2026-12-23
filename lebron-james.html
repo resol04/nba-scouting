@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>르브론 제임스 · 1페이지 스카우팅 리포트</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f4f6;--card:#fdfdfe;--line:#e3e3e8;--txt:#111;--sub:#7a7a82;--team:#006BB6;}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{background:var(--bg);color:var(--txt);font-family:'Noto Sans KR',sans-serif;font-weight:400;line-height:1.5;}
+.wrap{max-width:900px;margin:0 auto;padding:14px;}
+.main{display:grid;grid-template-columns:1fr;gap:12px;}
+@media(min-width:760px){.main{grid-template-columns:1fr 1fr;}.span2{grid-column:1/-1;}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;min-width:0;}
+.sub{color:var(--sub);font-size:12px;}
+.h{font-weight:700;font-size:14px;margin-bottom:6px;}
+.tag{display:inline-block;border:1px solid #cfcfd6;border-radius:999px;padding:2px 9px;font-size:12px;margin:2px 3px 2px 0;background:#f4f4f6;}
+.tag.analysis{border-style:dashed;font-size:11px;padding:1px 7px;color:#55555c;background:transparent;}
+.num{font-weight:300;font-size:26px;line-height:1.1;}
+/* header */
+.head{display:flex;gap:12px;align-items:stretch;}
+.photo{width:104px;min-width:104px;height:132px;border-radius:12px;overflow:hidden;
+  background:linear-gradient(160deg,var(--team) 0%,#111 100%);display:flex;align-items:flex-end;justify-content:center;}
+.photo img{width:100%;height:100%;object-fit:contain;object-position:bottom;}
+.photo .init{color:#fff;font-size:40px;font-weight:300;padding-bottom:34px;}
+.info{flex:1;min-width:0;}
+.name-ko{font-size:21px;font-weight:700;}
+.name-en{font-size:12px;color:var(--sub);}
+.meta{font-size:12px;color:#55555c;margin:2px 0;}
+.oneline{font-size:14px;font-weight:700;margin-top:6px;}
+/* tiles */
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;}
+@media(min-width:760px){.tiles{grid-template-columns:repeat(6,1fr);}}
+.tile{background:#f4f4f6;border-radius:12px;padding:10px 12px;}
+.tile .lb{font-size:11px;color:var(--sub);}
+/* roles */
+.rrow{display:flex;gap:8px;align-items:baseline;margin:5px 0;font-size:13px;}
+.rrow .lb{flex:0 0 58px;color:var(--sub);font-size:12px;}
+.rrow .ct{flex:1;min-width:0;}
+/* radar */
+.radar-flex{display:flex;flex-direction:column;gap:8px;}
+@media(min-width:520px){.radar-flex{flex-direction:row;align-items:center;gap:16px;}}
+.radar-flex svg{width:100%;max-width:270px;margin:0 auto;flex:0 0 auto;display:block;}
+table.hx{border-collapse:collapse;width:100%;font-size:12.5px;}
+table.hx th,table.hx td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:left;vertical-align:top;}
+table.hx th{color:var(--sub);font-weight:500;font-size:11.5px;}
+.gbadge{display:inline-block;background:#111;color:#fff;border-radius:50%;width:22px;height:22px;text-align:center;line-height:22px;font-size:11px;font-weight:700;}
+.scale-line{font-size:11px;color:var(--sub);margin-top:6px;}
+/* court */
+.court-box{max-width:420px;margin:0 auto;}
+.court-box svg{width:100%;height:auto;display:block;}
+.legend{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;font-size:11.5px;color:#55555c;margin-top:6px;}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px;}
+.caption{font-size:11px;color:var(--sub);margin-top:4px;text-align:center;}
+/* sw */
+.sw{display:flex;gap:8px;align-items:flex-start;margin:7px 0;}
+.sw .p{width:9px;height:9px;border-radius:50%;margin-top:7px;flex:0 0 auto;}
+.sw .t{font-weight:700;font-size:13.5px;}
+.sw .d{font-size:12.5px;color:#55555c;}
+ul.cps{margin:6px 0 0;padding-left:18px;font-size:12.5px;color:#333;}
+ul.cps li{margin:3px 0;}
+footer{font-size:11px;color:var(--sub);text-align:center;padding:12px 0 4px;}
+body.embed{background:transparent;}
+body.embed .wrap{padding:0;max-width:100%;}
+body.embed footer{display:none;}
+@page{size:A4;margin:8mm;}
+@media print{
+  body{background:#fff;font-size:11px;}
+  .wrap{max-width:none;padding:0;}
+  .main{grid-template-columns:1fr 1fr;gap:6px;}
+  .span2{grid-column:1/-1;}
+  .card{border:1px solid #ccc;break-inside:avoid;padding:8px 10px;}
+  .court-box{max-width:300px;}
+  .radar-flex svg{max-width:200px;}
+  footer{display:none;}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="main" id="app"></div>
+<footer>출처 Basketball-Reference · 등급은 기록 기반 분석, 영상·트래킹 미반영</footer>
+</div>
+<script>
+const PLAYER = {
+  name_ko:"르브론 제임스", name_en:"LeBron James",
+  team_ko:"필라델피아 76ers", team_color:"#006BB6",
+  headshot:"https://cdn.nba.com/headshots/nba/latest/1040x760/2544.png",
+  pos:"PF", age:"42세", height:"206cm", weight:"113kg",
+  asof:"2026-12-22 (KST)", games:22,
+  summary:"42세 시즌에도 림 FG% .773, TS% .604를 내는 고효율 선발 허브.",
+  perGame:{mp:32.8, pts:17.7, trb:6.5, ast:6.4, stl:1.0, blk:0.6, tov:2.5, pf:1.8, fg3p:.402, ft:.734, fg3pa:4.2, fta:3.6},
+  adv:{ts:.604, ftr:.275, usg:22.7, astpct:31.2, tovpct:14.4, stlpct:1.6, blkpct:1.7, drbpct:20.4, dbpm:0.9, bpm:3.9, ws48:.123},
+  onoff:null,
+  tot:{fga:287, tpm:37, tpa:92, opm:110, opa:195},
+  shoot:{
+    fgaDist:{d03:.307, d310:.223, d1016:.073, d163p:.077},
+    fgDist:{d03:.773, d310:.391, d1016:.476, d163p:.318},
+    ast2:.545, ast3:.757, corner3pa:.207, corner3p:.474},
+  role:"선발", roleNote:"22경기 전부 선발, 경기당 32.8분",
+  offTags:["플레이메이커·핸들러","허브","슬래셔","오프볼","포스트"],
+  defTags:["헬프 디펜더","리바운드","세로수비"],
+  etc:"–", etcNote:"리더십은 기록으로 확인 불가",
+  hexa:[
+    {axis:"득점", grade:"A", val:80, evidence:"PTS 17.7 · USG% 22.7 · 림 FG% .773"},
+    {axis:"슈팅", grade:"A", val:80, evidence:"3P% .402 · FT% .734 · TS% .604"},
+    {axis:"플레이메이킹", grade:"A", val:80, evidence:"AST 6.4 · AST% 31.2 · TOV 2.5 · TOV% 14.4"},
+    {axis:"수비", grade:"B", val:60, evidence:"DBPM 0.9 · STL% 1.6 · BLK% 1.7"},
+    {axis:"리바운드·허슬", grade:"B", val:60, evidence:"TRB 6.5 · DRB% 20.4"},
+    {axis:"오프볼·기동력", grade:"B", val:60, evidence:"2점 어시스트 비율 .545 · 3PA 4.2 · 코너 3P% .474"}
+  ],
+  strengths:[
+    {t:"림 마무리", d:"0-3ft FG% .773, TS% .604"},
+    {t:"허브 조율", d:"AST 6.4 · AST% 31.2, TOV% 14.4"}
+  ],
+  weaknesses:[
+    {t:"중거리 효율", d:"3-10ft FG% .391 · 16ft-3P FG% .318"},
+    {t:"자유투", d:"FT% .734 (58/79), FTr .275"}
+  ],
+  checkpoints:[
+    "0-3ft FG% .773 유지 여부",
+    "3P% .402와 코너 3P% .474가 시즌 끝까지 이어지는지",
+    "42세 시즌 경기당 32.8분의 출전 부담"
+  ]
+};
+
+/* ---------- helpers ---------- */
+function pctColor(kind,p){
+  if(p==null) return "#bdbdbd";
+  if(kind==="two"){ if(p<.40) return "#e57373"; if(p<=.55) return "#f4d03f"; return "#66bb6a"; }
+  if(p<.34) return "#e57373"; if(p<=.38) return "#f4d03f"; return "#66bb6a";
+}
+const fmt=(v)=> (v==null)?"–":(typeof v==="number"? ((v<1&&v>0)? (""+v).replace("0.","."): (""+Math.round(v*1000)/1000)) : v);
+const pctTxt=(p)=> p==null?"–":(Math.round(p*1000)/10)+"%";
+
+function calcZones(p){
+  const t=p.tot, s=p.shoot, F=t.fga;
+  const keys=["d03","d310","d1016","d163p"], att={}, mk={};
+  keys.forEach(k=>{ att[k]=Math.round(s.fgaDist[k]*F); mk[k]=Math.round(att[k]*s.fgDist[k]); });
+  // 2점 합계 보정
+  let di=keys.reduce((a,k)=>a+att[k],0)-t.opa; if(di!==0) att.d310-=di;
+  let dm=keys.reduce((a,k)=>a+mk[k],0)-t.opm; if(dm!==0) mk.d310-=dm;
+  const cA=Math.round(s.corner3pa*t.tpa), cM=Math.round(cA*s.corner3p);
+  const aA=t.tpa-cA, aM=t.tpm-cM;
+  return {
+    rim:{m:mk.d03,a:att.d03,p:s.fgDist.d03},
+    s310:{m:mk.d310,a:att.d310,p:s.fgDist.d310},
+    s1016:{m:mk.d1016,a:att.d1016,p:s.fgDist.d1016},
+    s163:{m:mk.d163p,a:att.d163p,p:s.fgDist.d163p},
+    arc3:{m:aM,a:aA,p:aA?aM/aA:null},
+    corner:{m:cM,a:cA,p:s.corner3p}
+  };
+}
+
+const app=document.getElementById("app");
+function card(cls){ const d=document.createElement("div"); d.className="card "+(cls||""); app.appendChild(d); return d; }
+function chip(txt,analysis){ const s=document.createElement("span"); s.className="tag"+(analysis?" analysis":""); s.textContent=txt; return s; }
+const aTag='<span class="tag analysis">분석</span>';
+
+/* 1. header */
+(function(){
+  const c=card("span2");
+  c.innerHTML=`<div class="head"><div class="photo" id="photo"></div>
+    <div class="info">
+      <div class="name-ko">${PLAYER.name_ko}</div>
+      <div class="name-en">${PLAYER.name_en}</div>
+      <div class="meta">${PLAYER.team_ko} · ${PLAYER.pos} · ${PLAYER.age} · ${PLAYER.height} / ${PLAYER.weight}</div>
+      <div class="meta">기준일 ${PLAYER.asof} · ${PLAYER.games}경기</div>
+      <div class="oneline">${PLAYER.summary}</div>
+    </div></div>`;
+  const ph=c.querySelector("#photo"), img=new Image();
+  img.alt=PLAYER.name_ko;
+  img.onload=()=>ph.appendChild(img);
+  img.onerror=()=>{ const d=document.createElement("div"); d.className="init"; d.textContent=PLAYER.name_en.split(" ").map(w=>w[0]).join(""); ph.appendChild(d); };
+  img.src=PLAYER.headshot;
+})();
+
+/* 2. tiles */
+(function(){
+  const c=card("span2"), g=PLAYER.perGame, a=PLAYER.adv;
+  const sixth=(PLAYER.onoff!=null)?{lb:"온/오프 넷",v:PLAYER.onoff}:{lb:"WS/48",v:a.ws48};
+  const items=[{lb:"PTS",v:g.pts},{lb:"TRB",v:g.trb},{lb:"AST",v:g.ast},{lb:"TS%",v:a.ts},{lb:"BPM",v:a.bpm},sixth];
+  c.innerHTML=`<div class="tiles">`+items.map(i=>`<div class="tile"><div class="lb">${i.lb}</div><div class="num">${fmt(i.v)}</div></div>`).join("")+`</div>`;
+})();
+
+/* 3. roles */
+(function(){
+  const c=card("span2");
+  c.innerHTML=`<div class="h">역할</div>`;
+  const row=(lb,fill)=>{ const r=document.createElement("div"); r.className="rrow";
+    r.innerHTML=`<span class="lb">${lb}</span><span class="ct"></span>`; fill(r.querySelector(".ct")); c.appendChild(r); };
+  row("역할 등급",e=>{ e.innerHTML=`<b>${PLAYER.role}</b> <span class="sub">${PLAYER.roleNote}</span>`; });
+  row("공격",e=>{ PLAYER.offTags.forEach(t=>e.appendChild(chip(t))); e.insertAdjacentHTML("beforeend",aTag); });
+  row("수비",e=>{ PLAYER.defTags.forEach(t=>e.appendChild(chip(t))); e.insertAdjacentHTML("beforeend",aTag); });
+  row("기타",e=>{ e.innerHTML=`<b>${PLAYER.etc}</b> <span class="sub">${PLAYER.etcNote}</span>`; });
+})();
+
+/* 4. radar */
+(function(){
+  const c=card("span2");
+  const CX=135, CY=118, R=72, N=6;
+  const pt=(i,v)=>{ const a=(-90+i*60)*Math.PI/180; return [CX+R*v*Math.cos(a), CY+R*v*Math.sin(a)]; };
+  let s=`<svg viewBox="0 0 270 236" role="img" aria-label="능력치 육각형">`;
+  for(let l=1;l<=5;l++){
+    const ps=[]; for(let i=0;i<N;i++){ const [x,y]=pt(i,l/5); ps.push(x.toFixed(1)+","+y.toFixed(1)); }
+    s+=`<polygon points="${ps.join(" ")}" fill="none" stroke="#dcdce2" stroke-width="1"/>`;
+  }
+  for(let i=0;i<N;i++){ const [x,y]=pt(i,1); s+=`<line x1="${CX}" y1="${CY}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="#e3e3e8"/>`; }
+  const vp=PLAYER.hexa.map((h,i)=>pt(i,h.val/100).map(n=>n.toFixed(1)).join(","));
+  s+=`<polygon points="${vp.join(" ")}" fill="${PLAYER.team_color}" fill-opacity=".28" stroke="${PLAYER.team_color}" stroke-width="1.5"/>`;
+  PLAYER.hexa.forEach((h,i)=>{
+    const [x,y]=pt(i,h.val/100);
+    s+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="10" fill="#111"/><text x="${x.toFixed(1)}" y="${(y+3.5).toFixed(1)}" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">${h.grade}</text>`;
+    const [lx,ly]=pt(i,1.3);
+    const anchor = Math.abs(lx-CX)<4?"middle":(lx>CX?"start":"end");
+    const ax = anchor==="start"? lx-6 : anchor==="end"? lx+6 : lx;
+    s+=`<text x="${ax.toFixed(1)}" y="${(ly+4).toFixed(1)}" text-anchor="${anchor}" font-size="10.5" fill="#444">${h.axis}</text>`;
+  });
+  s+=`</svg>`;
+  const rows=PLAYER.hexa.map(h=>`<tr><td>${h.axis}</td><td><span class="gbadge">${h.grade}</span></td><td class="sub">${h.evidence}</td></tr>`).join("");
+  c.innerHTML=`<div class="h">능력치 ${aTag}</div><div class="radar-flex"><div>${s}</div>
+    <div style="flex:1;min-width:0;"><table class="hx"><tr><th>축</th><th>등급</th><th>근거</th></tr>${rows}</table>
+    <div class="scale-line">S100 · A80 · B60 · C40</div></div></div>`;
+})();
+
+/* 5. shot zones (px: 5px = 1ft, hoop 5.25ft from baseline) */
+(function(){
+  const z=calcZones(PLAYER), c=card("span2");
+  const L=5, Rr=255, T=34, B=270, HX=130, HY=60, R3=119, CL=20, CR=240, CY=105;
+  const inside=`M ${CL} ${T} V ${CY} A ${R3} ${R3} 0 0 0 ${CR} ${CY} V ${T} Z`;
+  const col=(k,kind)=>pctColor(kind,z[k].p);
+  let s=`<svg viewBox="0 0 260 282" role="img" aria-label="슛 구역">
+  <defs><clipPath id="in"><path d="${inside}"/></clipPath><clipPath id="ct"><rect x="${L}" y="${T}" width="${Rr-L}" height="${B-T}"/></clipPath></defs>
+  <rect width="260" height="282" fill="#fff"/>
+  <rect x="${L}" y="${T}" width="${Rr-L}" height="${B-T}" fill="#e9cfa6"/>
+  <g clip-path="url(#ct)">
+    <rect x="${L}" y="${T}" width="${Rr-L}" height="${B-T}" fill="${col("arc3","t")}"/>
+    <rect x="${L}" y="${T}" width="${CL-L}" height="${CY-T}" fill="${col("corner","t")}" stroke="#fff" stroke-width="1"/>
+    <rect x="${CR}" y="${T}" width="${Rr-CR}" height="${CY-T}" fill="${col("corner","t")}" stroke="#fff" stroke-width="1"/>
+    <path d="${inside}" fill="${col("s163","w")}"/>
+    <g clip-path="url(#in)">
+      <circle cx="${HX}" cy="${HY}" r="80" fill="${col("s1016","w")}" stroke="#fff" stroke-width="1"/>
+      <circle cx="${HX}" cy="${HY}" r="50" fill="${col("s310","w")}" stroke="#fff" stroke-width="1"/>
+      <circle cx="${HX}" cy="${HY}" r="15" fill="${col("rim","w")}" stroke="#fff" stroke-width="1"/>
+    </g>
+  </g>`.replace(/col\(.*?\)/g,"");
+  s=s.replace(/fill="undefined"/g,"");
+  // (색상 재지정: 위 템플릿은 구조용, 아래에서 정확히 다시 그림)
+  const twoCol=k=>pctColor("two",z[k].p), thrCol=k=>pctColor("three",z[k].p);
+  s=`<svg viewBox="0 0 260 282" role="img" aria-label="슛 구역">
+  <defs><clipPath id="in"><path d="${inside}"/></clipPath><clipPath id="ct"><rect x="${L}" y="${T}" width="${Rr-L}" height="${B-T}"/></clipPath></defs>
+  <rect width="260" height="282" fill="#fff"/>
+  <rect x="${L}" y="${T}" width="${Rr-L}" height="${B-T}" fill="#e9cfa6"/>
+  <g clip-path="url(#ct)">
+    <rect x="${L}" y="${T}" width="${Rr-L}" height="${B-T}" fill="${thrCol("arc3")}"/>
+    <rect x="${L}" y="${T}" width="${CL-L}" height="${CY-T}" fill="${thrCol("corner")}" stroke="#fff" stroke-width="1"/>
+    <rect x="${CR}" y="${T}" width="${Rr-CR}" height="${CY-T}" fill="${thrCol("corner")}" stroke="#fff" stroke-width="1"/>
+    <path d="${inside}" fill="${twoCol("s163")}"/>
+    <g clip-path="url(#in)">
+      <circle cx="${HX}" cy="${HY}" r="80" fill="${twoCol("s1016")}" stroke="#fff" stroke-width="1"/>
+      <circle cx="${HX}" cy="${HY}" r="50" fill="${twoCol("s310")}" stroke="#fff" stroke-width="1"/>
+      <circle cx="${HX}" cy="${HY}" r="15" fill="${twoCol("rim")}" stroke="#fff" stroke-width="1"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#fff" stroke-width="2">
+    <rect x="${L}" y="${T}" width="${Rr-L}" height="${B-T}"/>
+    <rect x="90" y="${T}" width="80" height="95"/>
+    <path d="M 100 129 A 30 30 0 0 0 160 129"/>
+    <path d="${inside.replace(" Z","")}"/>
+    <path d="M 110 60 A 20 20 0 0 0 150 60"/>
+  </g>
+  <line x1="120" y1="${T+2}" x2="140" y2="${T+2}" stroke="#fff" stroke-width="3"/>
+  <circle cx="${HX}" cy="${HY}" r="5" fill="none" stroke="#fff" stroke-width="2"/>`;
+  const lbl=(x,y,k,name,w)=>{ w=w||64; return `<g><rect x="${x-w/2}" y="${y-14}" width="${w}" height="28" rx="4" fill="rgba(0,0,0,.62)"/>
+    <text x="${x}" y="${y-3}" text-anchor="middle" font-size="9.5" fill="#fff">${name}</text>
+    <text x="${x}" y="${y+9}" text-anchor="middle" font-size="10" fill="#fff" font-weight="500">${z[k].m}/${z[k].a} · ${pctTxt(z[k].p)}</text></g>`; };
+  s+=lbl(130,97,"s310","3-10ft");
+  s+=lbl(130,127,"s1016","10-16ft");
+  s+=lbl(130,160,"s163","16ft-3점선");
+  s+=lbl(130,225,"arc3","정면·45도 3점",84);
+  // corner label on the right with leader
+  s+=`<line x1="${CR+8}" y1="62" x2="${CR+8}" y2="62" stroke="#fff"/><line x1="206" y1="62" x2="${CR+7}" y2="62" stroke="#fff" stroke-width="1.5"/>`;
+  s+=lbl(176,62,"corner","코너 3점",60);
+  // rim label outside the zone, leader line
+  s+=`<line x1="${HX}" y1="29" x2="${HX}" y2="${HY-8}" stroke="#fff" stroke-width="1.5"/><line x1="${HX}" y1="29" x2="${HX}" y2="${HY-8}" stroke="#555" stroke-width=".4"/>`;
+  s+=`<g><rect x="${HX-44}" y="2" width="88" height="27" rx="4" fill="rgba(0,0,0,.7)"/>
+    <text x="${HX}" y="13" text-anchor="middle" font-size="9.5" fill="#fff">림 0-3ft</text>
+    <text x="${HX}" y="24" text-anchor="middle" font-size="10" fill="#fff" font-weight="500">${z.rim.m}/${z.rim.a} · ${pctTxt(z.rim.p)}</text></g></svg>`;
+  c.innerHTML=`<div class="h">슛 구역</div><div class="court-box">${s}</div>
+    <div class="legend"><span><i class="dot" style="background:#e57373"></i>평균 이하</span><span><i class="dot" style="background:#f4d03f"></i>평균권</span><span><i class="dot" style="background:#66bb6a"></i>평균 이상</span></div>
+    <div class="caption">색 = 성공률, 거리 구역 기준, 좌우 구분 없음</div>`;
+})();
+
+/* 6. strengths / weaknesses / checkpoints */
+(function(){
+  const c=card("span2");
+  const sw=(arr,col)=>arr.map(x=>`<div class="sw"><span class="p" style="background:${col}"></span><div><span class="t">${x.t}</span><div class="d">${x.d}</div></div></div>`).join("");
+  c.innerHTML=`<div class="h">강점 ${aTag}</div>${sw(PLAYER.strengths,"#43a047")}
+    <div class="h" style="margin-top:10px;">약점 ${aTag}</div>${sw(PLAYER.weaknesses,"#e53935")}
+    <div class="h" style="margin-top:10px;">체크 포인트</div><ul class="cps">${PLAYER.checkpoints.map(t=>`<li>${t}</li>`).join("")}</ul>`;
+})();
+
+/* embed */
+if(new URLSearchParams(location.search).get("embed")==="1") document.body.classList.add("embed");
+</script>
+</body>
+</html>
