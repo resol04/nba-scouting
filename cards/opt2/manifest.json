@@ -425,7 +425,7 @@
    "p2_path": "nba27/cards_opt2/p2/deni-avdija_opt1.png",
    "p2_slug": "deni-avdija_opt1",
    "p1_bytes": 374642,
-   "p2_bytes": null,
+   "p2_bytes": 570845,
    "p1_checks": {
     "clip": 0,
     "hiddenClip": 0,
@@ -442,7 +442,22 @@
      1107
     ]
    },
-   "p2_checks": null,
+   "p2_checks": {
+    "clip": 0,
+    "hiddenClip": 0,
+    "ovx": 0,
+    "svgOut": 0,
+    "cardH": [
+     290
+    ],
+    "cardW": [
+     415
+    ],
+    "body": [
+     920,
+     1095
+    ]
+   },
    "p2_note": "예시(0옵션)는 1옵션 Deni Avdija와 같은 선수 — 1옵션 2/2장 파일 공유"
   },
   {
